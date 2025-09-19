@@ -1,0 +1,33 @@
+{
+  "name": "cse-341-project2",
+  "version": "1.0.0",
+  "description": "Repository for cse341 web services - project2",
+  "homepage": "https://github.com/nilberth-escobar/cse341-project2#readme",
+  "bugs": {
+    "url": "https://github.com/nilberth-escobar/cse341-project2/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nilberth-escobar/cse341-project2.git"
+  },
+  "license": "ISC",
+  "author": "Nilberth Escobar",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "express-validator": "^7.2.1",
+    "mongodb": "^6.19.0",
+    "passport": "^0.7.0",
+    "passport-github2": "^0.1.12",
+    "swagger-autogen": "^2.23.7",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
